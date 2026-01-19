@@ -1,0 +1,16 @@
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace TICKET_17.Areas.Admin.Controllers
+{
+    public class DashboardController : Controller
+    {
+        [Area("Admin")]
+        
+            public IActionResult Index()
+            {
+                return View();
+            }
+        
+    }
+}
